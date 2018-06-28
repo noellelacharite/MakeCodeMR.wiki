@@ -2,7 +2,7 @@
 This project was inspired by the makecode.com idea and website, allowing students to build software with blocks. I want to take this a step further and build an interactive gaming world where students can learn to become builders and create software in a multi-modal world.
 
 ## Story
-### # INSPIRATION
+### INSPIRATION
 Everyone needs to learn to code. Coding is a skill that serves as building block for achieving an incredible amount of things in this world. Teaching everyone to code will enable people to think in new ways, shift their world view and be empower to build and change the world that is around them. This project was inspired by a recent Mixed Reality Hackathon. MakeCode is a great interactive coding environment, but it could be even more engaging if you could move blocks of code with your hands and have a truly immersive experience, building and executing code. I can see this becoming an afternoon program in schools and communities world wide, meetups and Saturday coding sessions. There could also be week long summer sessions, allowing students to dive deeper and build more meaningful experiences.
 
 ## HOW IT WILL WORK / HOW IT WILL BE BUILT
